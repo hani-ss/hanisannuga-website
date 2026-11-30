@@ -7,8 +7,7 @@ export const site = {
   url: process.env.NEXT_PUBLIC_SITE_URL ?? 'https://hanisannuga.example.com',
   email: 'h.sannuga@gmail.com',
   emailIsPlaceholder: false,
-  /** PLACEHOLDER: replace with your GitHub profile URL. */
-  github: 'https://github.com/your-github-username',
+  github: 'https://github.com/hani-ss',
   linkedin: 'https://www.linkedin.com/in/hani-sannuga-739885363',
   cvPath: '/cv/Hani_Sannuga_CV.docx',
   graduationYear: 2027,

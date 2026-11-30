@@ -21,7 +21,7 @@ export const mlFinancialMarkets: Project = {
     en: 'University of Nottingham · Machine Learning',
     zh: '诺丁汉大学 · 机器学习',
   },
-  period: { en: 'Add project dates', zh: '请填写项目时间', placeholder: true },
+  period: { en: '2026 – present', zh: '2026 年至今' },
   role: {
     en: 'Add your role (e.g. individual project or team member)',
     zh: '请填写您的角色（例如个人项目或团队成员）',
@@ -51,8 +51,8 @@ export const mlFinancialMarkets: Project = {
     {
       title: { en: 'Data preparation', zh: '数据准备' },
       body: {
-        en: 'Historical Nasdaq-100 market data was cleaned and aligned using pandas and NumPy. Add details on the data source, date range and how missing values or index changes were handled.',
-        zh: '使用 pandas 和 NumPy 清洗并对齐纳斯达克 100 历史市场数据。请补充数据来源、时间范围以及缺失值或成分股变动的处理方式。',
+        en: 'Historical market data for 87 Nasdaq-100 stocks was cleaned and aligned in Python with pandas and NumPy, and one-day and five-day returns were calculated as inputs for predicting the next trading session’s return. Add details on the data source, date range and how missing values were handled.',
+        zh: '使用 Python（pandas 与 NumPy）清洗并对齐 87 只纳斯达克 100 成分股的历史市场数据，并计算一日与五日收益作为预测下一交易日收益的输入。请补充数据来源、时间范围以及缺失值的处理方式。',
         placeholder: true,
       },
     },

@@ -51,7 +51,7 @@ export const en = {
       focus: 'Focus',
       focusValue: 'AI, ML & software engineering',
       languages: 'Languages',
-      languagesValue: 'English · Mandarin (studying)',
+      languagesValue: 'English (native) · Mandarin (HSK 4–5)',
     },
   },
   projects: {
@@ -98,9 +98,11 @@ export const en = {
     highlights: {
       title: 'At a glance',
       items: [
-        'Final-year BSc Computer Science student, graduating 2027',
-        'Exchange year at the University of Nottingham Ningbo China',
-        'Studying Mandarin Chinese',
+        'Final-year BSc Computer Science student, graduating 2027 (expected 2:1)',
+        'Exchange year at the University of Nottingham Ningbo China, 2025 – 2026',
+        'First place, intermediate category — “China and Me” Chinese speaking competition, Nottingham Confucius Institute (2026)',
+        'Mandarin at self-assessed HSK 4–5; 74% in Mandarin 4A',
+        'Customer-facing experience as a Retail Assistant at Primark, York (2023)',
         'Interested in software engineering, AI/ML, technology consulting and tech-focused business roles',
       ],
     },

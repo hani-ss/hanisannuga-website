@@ -21,11 +21,10 @@ export const multiAgentMedicalSimulation: Project = {
     en: 'University of Nottingham Ningbo China · Software Engineering',
     zh: '宁波诺丁汉大学 · 软件工程',
   },
-  period: { en: 'Add project dates', zh: '请填写项目时间', placeholder: true },
+  period: { en: '2025 – 2026', zh: '2025 – 2026' },
   role: {
-    en: 'Team member — add team size and your official role',
-    zh: '团队成员（请填写团队人数及您的正式角色）',
-    placeholder: true,
+    en: 'Team member — interactive timeline (Vue.js), final report and presentation',
+    zh: '团队成员：交互式时间线（Vue.js）、最终报告与项目展示',
   },
   stack: ['Vue.js', 'Phaser', 'Flask', 'Large language models'],
   links: {

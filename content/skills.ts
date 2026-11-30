@@ -14,7 +14,7 @@ export const skillGroups: SkillGroup[] = [
   {
     id: 'languages',
     title: { en: 'Programming languages', zh: '编程语言' },
-    items: ['Python', 'Swift', 'JavaScript', 'SQL'],
+    items: ['Python', 'Swift', 'JavaScript', 'SQL', 'C'],
   },
   {
     id: 'ai-ml',
