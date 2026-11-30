@@ -23,9 +23,8 @@ export const mlFinancialMarkets: Project = {
   },
   period: { en: '2026 – present', zh: '2026 年至今' },
   role: {
-    en: 'Add your role (e.g. individual project or team member)',
-    zh: '请填写您的角色（例如个人项目或团队成员）',
-    placeholder: true,
+    en: 'Team member',
+    zh: '团队成员',
   },
   stack: ['Python', 'pandas', 'NumPy', 'scikit-learn'],
   links: {
